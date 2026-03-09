@@ -1,0 +1,76 @@
+@font-face {
+  font-family: 'GC-volkgen';
+  src: url('../fonts/GC-volkgen.ttf') format('truetype');
+}
+
+body{
+
+background:#0F0E0E;
+color:white;
+font-family:'GC-volkgen', Arial, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+
+}
+
+.dashboard{
+
+width:400px;
+
+}
+
+.connect-box {
+padding:25px;
+border-radius:10px;
+margin-bottom:20px;
+text-align:center;
+
+}
+
+.platform-icons {
+display:flex;
+justify-content:space-between;
+margin:20px 0;
+
+}
+
+.platform{
+
+background:#0F0E0E;
+border:none;
+padding:12px;
+border-radius:8px;
+color:white;
+cursor:pointer;
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:6px;
+
+}
+
+.platform svg{
+
+width:100px;
+height:100px;
+fill:none;
+
+}
+
+#skip{
+
+margin-top:10px;
+background:#fcfcf7;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+
+}
+
+button:hover {
+    background: #0F0E0E;
+    opacity: 0.9;
+}

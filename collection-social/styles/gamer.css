@@ -1,0 +1,85 @@
+@font-face {
+  font-family: 'GC-volkgen';
+  src: url('../fonts/GC-volkgen.ttf') format('truetype');
+  font-family: 'Kiona';
+  src: url('../fonts/Kiona-Regular.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+    font-family: 'GC-volkgen', Arial, Helvetica, sans-serif;
+    background: #0F0E0E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: #fcfcf7;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+    border-radius: 10px;
+    width: 320px;
+    color: black;
+}
+
+h1 {
+    font-family: 'GC-volkgen', Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #EBF0F1;
+    border: none;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #000000;
+    border: none;
+    border-radius: 6px;
+    color: #fcfcf7;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0F0E0E;
+    opacity: 0.9;
+}
+
+.register {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon svg {
+    position: absolute;
+    left: 10px;
+    pointer-events: none;
+}
+
+.input-with-icon input {
+    padding-left: 40px; /* Ajuste para dar espaço ao ícone */
+    width: 100%;
+    box-sizing: border-box;
+}
+
